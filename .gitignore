@@ -1,0 +1,131 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+secrets/
+credentials.json
+
+# ==========================================
+# Jupyter Notebooks
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Machine Learning & Models
+# ==========================================
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.onnx
+*.joblib
+*.pkl
+*.safetensors
+*.bin
+models/
+checkpoints/
+wandb/
+mlruns/
+
+# ==========================================
+# Embeddings & Vector Databases
+# ==========================================
+.qdrant/
+qdrant_storage/
+storage/
+chroma_db/
+faiss_index/
+*.faiss
+
+# ==========================================
+# Generated Data & Temporary Files
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.log
+logs/
+temp/
+tmp/
+.cache/
+
+# Keep project knowledge documents and source datasets
+# Ignore only generated outputs
+data/processed/
+data/outputs/
+data/generated/
+
+# ==========================================
+# Database
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================================
+# Docker
+# ==========================================
+.docker/
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
+# Testing
+# ==========================================
+.nox/
+.tox/
+reports/
+test-results/
