@@ -1,0 +1,4 @@
+promotion_id,product_sku,product_name,discount_percentage,start_date,end_date,description
+PROMO001,SKU001,Pepsi 1L,10,2026-12-01,2026-12-15,10 percent discount on Pepsi 1L
+PROMO002,SKU002,Chipsy Cheese 50g,15,2026-12-01,2026-12-10,15 percent discount on Chipsy Cheese
+PROMO003,SKU003,Juhayna Milk 1L,5,2026-12-01,2026-12-31,5 percent discount on Juhayna Milk

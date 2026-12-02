@@ -1,0 +1,14 @@
+Q: What is the minimum order value?
+A: The minimum order value is 1,000 EGP.
+
+Q: How long does delivery take?
+A: Standard delivery takes 24 to 48 hours.
+
+Q: Can retailers return damaged products?
+A: Yes. Damaged products can be returned within 48 hours of delivery.
+
+Q: When is delivery free?
+A: Orders above 10,000 EGP qualify for free delivery.
+
+Q: Do discounts require approval?
+A: Discounts above 15% require manager approval.

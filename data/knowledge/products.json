@@ -1,0 +1,34 @@
+[
+  {
+    "sku": "SKU001",
+    "name": "Pepsi 1L",
+    "category": "Beverages",
+    "brand": "Pepsi",
+    "unit_price": 25,
+    "unit": "bottle"
+  },
+  {
+    "sku": "SKU002",
+    "name": "Chipsy Cheese 50g",
+    "category": "Snacks",
+    "brand": "Chipsy",
+    "unit_price": 10,
+    "unit": "pack"
+  },
+  {
+    "sku": "SKU003",
+    "name": "Juhayna Milk 1L",
+    "category": "Dairy",
+    "brand": "Juhayna",
+    "unit_price": 40,
+    "unit": "carton"
+  },
+  {
+    "sku": "SKU004",
+    "name": "Edita Molto",
+    "category": "Bakery",
+    "brand": "Edita",
+    "unit_price": 8,
+    "unit": "piece"
+  }
+]
