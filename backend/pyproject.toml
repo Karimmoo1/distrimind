@@ -1,0 +1,20 @@
+[project]
+name = "distribmin-backend"
+version = "1.0.0"
+description = "Multi-Agent Retail & Distribution Management Platform"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q --strict-markers"
+markers = [
+    "integration: requires PostgreSQL, Redis or Qdrant services",
+    "security: authorization and token boundary tests",
+    "agent: agent workflow tests",
+]
+
+[tool.pylint.'MESSAGES CONTROL']
+disable = ["too-few-public-methods", "duplicate-code"]

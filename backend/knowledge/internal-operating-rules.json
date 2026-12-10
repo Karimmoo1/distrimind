@@ -1,0 +1,145 @@
+[
+  {
+    "id": "internal-operating-rules-who-may-see-this-document",
+    "title": "Internal operating rules: Who may see this document",
+    "text": "Internal operating rules: Who may see this document. This document is for managers only. It describes the internal rules the system's agents follow. Retailers and sales representatives must not receive it. The numbers below are the default settings of the platform and must be updated if the settings change.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-minimum-margin-and-price-floor",
+    "title": "Internal operating rules: Minimum margin and price floor",
+    "text": "Internal operating rules: Minimum margin and price floor. Every product must keep a minimum profit margin of 15 percent. The lowest allowed price is the unit cost divided by 0.85. The pricing agent recommends at least this price. Even a manager-approved price below this floor is refused when the change is applied.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-discount-cap",
+    "title": "Internal operating rules: Discount cap",
+    "text": "Internal operating rules: Discount cap. The maximum discount from the list price is 20 percent. If the recent average selling price is more than 20 percent below the list price, the pricing agent marks the product as an excessive discount and recommends a price that is not below the lowest allowed price.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-pricing-review-statuses",
+    "title": "Internal operating rules: Pricing review statuses",
+    "text": "Internal operating rules: Pricing review statuses. The pricing agent gives each product one status: ok, below_min_margin, or excessive_discount. It also returns the recommended price, the margin, and a projected revenue change equal to the forecast units times the difference between the recommended and current price. It reviews up to 20 products at a time.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-demand-forecast-rules",
+    "title": "Internal operating rules: Demand forecast rules",
+    "text": "Internal operating rules: Demand forecast rules. The forecasting agent predicts demand per product for 30 days using XGBoost on calendar and rolling-average features. It needs at least 14 days of sales history. With less history, or if training fails, it uses a seasonal baseline (average sales times the weekday pattern) and says so. The uncertainty band is 1.28 times the validation error. It covers at most 20 products per request.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-replenishment-rules",
+    "title": "Internal operating rules: Replenishment rules",
+    "text": "Internal operating rules: Replenishment rules. The inventory agent uses a supplier lead time of 7 days and a safety stock of 7 days of demand. Reorder point equals daily demand times 14 days. Target stock equals daily demand times the forecast horizon plus 14 days. A product is low stock when available units are at or below the reorder point. The reorder quantity is the target minus available units, and the estimated cost is the unit cost times that quantity.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-delivery-route-planning-rules",
+    "title": "Internal operating rules: Delivery route planning rules",
+    "text": "Internal operating rules: Delivery route planning rules. The routing agent plans up to 50 stops at a time and respects each vehicle's capacity. Distances are straight-line distances from the first warehouse that has coordinates. The solver runs for at most 2 seconds. Stops that do not fit are reported as unassigned with a reason, for example demand larger than any vehicle. Delivery time windows are not modeled.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-approval-rules",
+    "title": "Internal operating rules: Approval rules",
+    "text": "Internal operating rules: Approval rules. Agents only propose reorders, price changes, and route dispatches. Each proposal creates an approval request that only a manager can approve or reject. A request expires after 24 hours. A rejection needs a reason. Approved changes are applied once, and a repeated approval does nothing. A reorder must be between 1 and 100,000 units.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-role-access-rules",
+    "title": "Internal operating rules: Role access rules",
+    "text": "Internal operating rules: Role access rules. Managers can see all data. Sales representatives can see only their assigned retailers. Retailers can see only their own data. Internal documents are for managers only. Role checks are made by the backend and never trust the screen.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-what-the-assistant-may-and-may-not-do",
+    "title": "Internal operating rules: What the assistant may and may not do",
+    "text": "Internal operating rules: What the assistant may and may not do. The retailer assistant answers from approved documents and three safe tools: product lookup, purchase history, and orders. It never runs raw SQL. It says so when the evidence is not enough. Live prices, stock, and order status come from the tools and not from documents.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  },
+  {
+    "id": "internal-operating-rules-records-and-audit",
+    "title": "Internal operating rules: Records and audit",
+    "text": "Internal operating rules: Records and audit. Messages, executions, and approvals are written to an audit log. Every price change is recorded in the pricing history with the requester and the approver. Approval decisions cannot be changed after they are made.",
+    "category": "other",
+    "visibility": "internal",
+    "source": "knowledge://internal-operating-rules",
+    "metadata": {
+      "synthetic": "true",
+      "document": "internal-operating-rules",
+      "language": "en"
+    }
+  }
+]

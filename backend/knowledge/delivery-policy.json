@@ -1,0 +1,119 @@
+[
+  {
+    "id": "delivery-policy-order-cut-off-times",
+    "title": "Delivery policy: Order cut-off times",
+    "text": "Delivery policy: Order cut-off times. Delivery policy: orders confirmed before 2:00 PM are delivered on the next delivery day for your region. Orders confirmed after 2:00 PM are treated as placed the next working day. Working days are Saturday to Thursday. We do not make routine deliveries on Fridays or on official public holidays. A delivery due on a holiday moves to the next delivery day.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-delivery-days-by-city",
+    "title": "Delivery policy: Delivery days by city",
+    "text": "Delivery policy: Delivery days by city. Our delivery days depend on your city:\n- Greater Cairo (Cairo and Giza): every day from Saturday to Thursday.\n- Alexandria: Saturday, Monday and Wednesday.\n- Delta and Canal cities (Mansoura, Tanta, Port Said, Suez and Ismailia): Sunday, Tuesday and Thursday.\n- Upper Egypt (Assiut, Minya, Luxor and Aswan): Saturday and Tuesday.\nYour sales representative can confirm the exact days for your area.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-delivery-windows",
+    "title": "Delivery policy: Delivery windows",
+    "text": "Delivery policy: Delivery windows. We deliver in two windows each day: morning from 8:00 to 12:00, and afternoon from 12:00 to 16:00. You choose a window when you place the order. We try to keep your chosen window, but heavy traffic or high demand, for example before Ramadan, may require a change. We will tell you if your window changes.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-minimum-order-values",
+    "title": "Delivery policy: Minimum order values",
+    "text": "Delivery policy: Minimum order values. The minimum order value is 3,000 EGP for every retailer. Orders at or above the minimum receive free delivery. The minimum applies to the order value after discounts and before any fees.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-small-order-fee",
+    "title": "Delivery policy: Small-order fee",
+    "text": "Delivery policy: Small-order fee. In Greater Cairo (Cairo and Giza) only, we accept orders below the minimum for a small-order fee of 100 EGP. In all other cities, orders below the minimum are not accepted. The fee is shown on the invoice. Combine several small orders into one to avoid the fee.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-express-same-day-delivery",
+    "title": "Delivery policy: Express same-day delivery",
+    "text": "Delivery policy: Express same-day delivery. Express same-day delivery is available in Greater Cairo (Cairo and Giza) for orders confirmed before 10:00 AM. The express fee is 150 EGP, and the order must be at least 3,000 EGP. Express delivery depends on stock and driver availability, and we confirm by phone whether we can deliver the same day.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-when-you-are-not-available",
+    "title": "Delivery policy: When you are not available",
+    "text": "Delivery policy: When you are not available. If no one can receive the delivery, the driver waits up to 10 minutes. After that, we reschedule the delivery for your next delivery day. A redelivery fee of 100 EGP applies from the second failed attempt for the same order. Please keep your phone reachable during your delivery window.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-checking-your-delivery",
+    "title": "Delivery policy: Checking your delivery",
+    "text": "Delivery policy: Checking your delivery. Check the number of cartons and their condition when the driver arrives, before you sign the delivery note. Write any shortage or visible damage on the delivery note. This protects your right to a replacement. Damage found later must still be reported within 24 hours, as explained in the return policy.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "delivery-policy-changing-or-cancelling-an-order",
+    "title": "Delivery policy: Changing or cancelling an order",
+    "text": "Delivery policy: Changing or cancelling an order. You may change or cancel an order free of charge before the 2:00 PM cut-off on the day before delivery. After that, the order may already be loaded. Cancelling a loaded order carries a 100 EGP fee. Contact your sales representative as early as possible.",
+    "category": "ordering",
+    "visibility": "public",
+    "source": "knowledge://delivery-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "delivery-policy",
+      "language": "en"
+    }
+  }
+]

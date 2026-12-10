@@ -1,0 +1,106 @@
+[
+  {
+    "id": "pricing-policy-how-our-prices-work",
+    "title": "Pricing policy: How our prices work",
+    "text": "Pricing policy: How our prices work. Pricing policy: all prices are quoted in Egyptian pounds (EGP) per unit, as shown in the ordering system. The same price list applies to every retailer and every city we serve. All retailers pay the same list price. Current prices are always in the ordering system and the price list, never in this document.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "pricing-policy-price-list-updates",
+    "title": "Pricing policy: Price list updates",
+    "text": "Pricing policy: Price list updates. We update the price list at most once per month. Standard customers receive 5 days written notice before a new price list starts. Contract customers receive 15 days notice. In rare cases of a sharp supplier cost change, we may update a single product sooner, and we will tell affected retailers as early as possible.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "pricing-policy-price-on-confirmed-orders",
+    "title": "Pricing policy: Price on confirmed orders",
+    "text": "Pricing policy: Price on confirmed orders. The price you pay is the price on the day your order is confirmed. If a price changes after you confirm an order, your order keeps the old price, even if delivery happens after the change. If you cancel and reorder, the new price applies.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "pricing-policy-volume-discounts",
+    "title": "Pricing policy: Volume discounts",
+    "text": "Pricing policy: Volume discounts. A volume discount applies automatically to the total value of one order, before delivery fees:\n- Orders from 10,000 EGP up to 24,999 EGP: 2% discount.\n- Orders of 25,000 EGP or more: 3.5% discount.\nThe discount is calculated on regular-price lines only. Promotional lines are excluded, because only one discount applies per product line.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "pricing-policy-early-payment-discount",
+    "title": "Pricing policy: Early payment discount",
+    "text": "Pricing policy: Early payment discount. Credit customers who pay an invoice in full within 3 days of the invoice date receive a 1% discount on that invoice. The payment must arrive by bank transfer or mobile wallet. Cash on delivery orders do not receive this discount.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "pricing-policy-invoices-and-vat",
+    "title": "Pricing policy: Invoices and VAT",
+    "text": "Pricing policy: Invoices and VAT. Listed prices include VAT unless the price list says otherwise. Each invoice shows the product lines, quantities, discounts, delivery fees and total. Invoices are issued on the delivery date and are available from your sales representative.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "pricing-policy-invoice-disputes",
+    "title": "Pricing policy: Invoice disputes",
+    "text": "Pricing policy: Invoice disputes. If you believe an invoice is wrong, tell your sales representative within 5 working days of the invoice date. Include the invoice number and the lines you question. We review each dispute within 5 working days and issue a credit note if the invoice was wrong. Disputes raised after 5 working days may not be accepted.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "pricing-policy-price-errors",
+    "title": "Pricing policy: Price errors",
+    "text": "Pricing policy: Price errors. If a price on an order is clearly an error, for example a price far below normal, we will contact you before delivery. You may then confirm the corrected price or cancel the line at no charge. We do not deliver at a clearly mistaken price.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://pricing-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "pricing-policy",
+      "language": "en"
+    }
+  }
+]

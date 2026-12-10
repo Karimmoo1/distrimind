@@ -1,0 +1,572 @@
+/*
+ * DistriMind design tokens: charcoal and bronze.
+ * Warm off-white page, white cards, charcoal for primary actions and the
+ * sidebar, and ONE accent, bronze, for the active nav indicator, the focus
+ * ring, the logo node and small highlights. Bronze text uses the darker
+ * --accent-text (5.1:1 or more). Status colors are used ONLY for status:
+ * green = approved/done, amber = waiting, red = rejected/failed.
+ * Every text pair is 4.5:1 or more; UI parts 3:1 or more.
+ * No gradients, glows or decorative shadows.
+ */
+:root {
+  color-scheme: light;
+
+  /* Neutrals (warm) */
+  --bg: #f4f2ee;
+  --surface: #ffffff;
+  --surface-2: #f4f2ee;      /* table headers, notices, assistant messages */
+  --surface-3: #ece8e1;      /* selected rows, user messages, neutral pills */
+  --row-hover: #faf9f6;
+  --border: #e4e0d8;         /* card and row lines (decorative) */
+  --border-control: #8c877f; /* form fields: 3.6:1 on white */
+  --text: #1f2024;
+  --text-secondary: #67645e; /* 5.9:1 on white, 5.3:1 on --bg */
+  --muted-ui: #85817a;       /* non-text only (lines, icons): fails 4.5:1 as text */
+
+  /* Charcoal: sidebar and primary buttons */
+  --charcoal: #24262b;
+  --charcoal-hover: #34373d;
+  --on-charcoal: #f2efe8;    /* 13.2:1 on charcoal */
+  --sidebar-link: #c9c5bd;   /* 8.8:1 on charcoal */
+  --sidebar-muted: #a8a49c;  /* 6.1:1 on charcoal */
+  --sidebar-active: #31343a; /* active link background; white text 12.5:1 */
+  --sidebar-hover: #2c2f34;
+  --sidebar-line: #3a3d43;
+  --accent-on-charcoal: #d9a46b; /* soft bronze "Mind": 6.8:1 on charcoal */
+
+  /* Accent: bronze. UI parts only; text uses --accent-text. Never a status. */
+  --accent: #b8793e;         /* 3.6:1 on white, 3.2:1 on --bg (UI parts) */
+  --accent-text: #8f5a26;    /* 5.7:1 on white, 5.1:1 on --bg */
+  --accent-tint: #f3e7d8;    /* text selection */
+
+  /* Status */
+  --ok-text: #2e6b46;
+  --ok-bg: #e5f1e9;
+  --ok-border: #b9d8c4;
+  --wait-text: #80530c;
+  --wait-bg: #fbefd8;
+  --wait-border: #ecd3a2;
+  --wait-surface: #fffaf0;
+  --bad-text: #9b3a2e;
+  --bad-bg: #f8e4e0;
+  --bad-border: #e8bdb4;
+
+  /* Type scale (small steps: calm, dense UI) */
+  --font-sans: var(--font-plex), var(--font-plex-arabic), system-ui, "Segoe UI", sans-serif;
+  --font-xs: 12px;     /* labels, table headers, message role, pills, small buttons */
+  --font-sm: 13px;     /* secondary text, table cells, buttons */
+  --font-nav: 13.5px;  /* sidebar links */
+  --font-base: 14px;   /* body text and typed input */
+  --font-h3: 14px;
+  --font-h2: 15px;     /* card titles */
+  --font-h1: 20px;     /* page titles */
+  --line: 1.5;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Controls and surfaces */
+  --control-h: 32px;
+  --control-h-sm: 28px;
+  --radius: 10px;
+  --radius-sm: 8px;
+  --card-pad: 16px;
+  --gap: 16px;         /* between cards and sections */
+  --page-max: 1100px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+
+  font-family: var(--font-sans);
+  font-size: var(--font-base);
+  line-height: var(--line);
+  background: var(--bg);
+  color: var(--text);
+  accent-color: var(--accent);
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+::selection { background: var(--accent-tint); color: var(--text); }
+
+h1, h2, h3 { line-height: 1.3; color: var(--text); font-weight: 600; text-wrap: balance; }
+h1 { font-size: var(--font-h1); margin: 0 0 var(--space-3); }
+h2 { font-size: var(--font-h2); margin: 0 0 var(--space-3); }
+h3 { font-size: var(--font-h3); margin: 0 0 var(--space-2); }
+p { margin: 0 0 var(--space-3); }
+
+a { color: inherit; text-decoration: none; }
+
+/* Numbers line up in tables and amounts. */
+.num, .amount { font-variant-numeric: tabular-nums; }
+
+/* Keyboard focus: always visible, a bronze ring (3:1 or more). */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---------- App shell: charcoal sidebar + content ---------- */
+.app { display: flex; min-height: 100vh; }
+.app-content { flex: 1; min-width: 0; }
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  width: 232px;
+  height: 100vh;
+  padding: var(--space-5) var(--space-3) 0;
+  background: var(--charcoal);
+  color: var(--on-charcoal);
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 var(--space-2) var(--space-6); /* 32px to the first link */
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--on-charcoal);
+}
+.sidebar-brand img { display: block; }
+.sidebar-brand-accent { color: var(--accent-on-charcoal); }
+
+/* The links scroll on a short screen; the account block stays at the bottom. */
+.sidebar-nav { display: flex; flex-direction: column; gap: 2px; flex: 1; min-height: 0; overflow-y: auto; padding-bottom: var(--space-3); }
+.sidebar-nav a {
+  position: relative;
+  display: block;
+  padding: var(--space-2) var(--space-3); /* 8 + 18 + 8 = 34px */
+  border-radius: 6px;
+  color: var(--sidebar-link);
+  font-size: var(--font-nav);
+  line-height: 18px;
+  font-weight: 500;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.sidebar-nav a.active { background: var(--sidebar-active); color: #fff; }
+/* Active page: a 2px bronze bar on the left of the link. */
+.sidebar-nav a.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: var(--space-2);
+  bottom: var(--space-2);
+  width: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+/* Account block: full-width divider, 16px padding all round. */
+.sidebar-account {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin: 0 calc(-1 * var(--space-3));
+  padding: var(--space-4);
+  border-top: 1px solid var(--sidebar-line);
+  min-width: 0;
+}
+.sidebar-email {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: var(--font-xs);
+  color: var(--sidebar-muted);
+}
+.sidebar-role {
+  padding: 1px var(--space-2);
+  border: 1px solid var(--sidebar-line);
+  border-radius: 999px;
+  background: var(--sidebar-active);
+  color: var(--on-charcoal);
+  font-size: var(--font-xs);
+  line-height: 18px;
+}
+button.sidebar-signout {
+  min-height: 0;
+  margin-top: var(--space-2); /* a clear gap above Sign out */
+  padding: var(--space-1) 0;
+  background: transparent;
+  border-color: transparent;
+  color: var(--sidebar-link);
+  font-size: var(--font-sm);
+  text-underline-offset: 3px;
+}
+
+/* ---------- Login: charcoal brand panel + form ---------- */
+.brand-accent { color: var(--accent-text); }
+.auth-page { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
+/* Logo top-left, the message centred in the free height, a small footer at the bottom. */
+.auth-brand { display: flex; flex-direction: column; padding: 40px; background: var(--charcoal); color: var(--on-charcoal); }
+.auth-brand-body { flex: 1; display: flex; flex-direction: column; justify-content: center; max-width: 380px; padding: var(--space-6) 0; }
+.auth-wordmark { display: flex; align-items: center; gap: var(--space-3); font-size: 20px; font-weight: 600; }
+.auth-wordmark img { display: block; }
+.auth-tagline { margin: 0 0 var(--space-4); font-size: 18px; line-height: 1.4; color: var(--on-charcoal); text-wrap: balance; }
+.auth-footer { margin: 0; font-size: var(--font-xs); color: var(--sidebar-muted); }
+.auth-points { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); color: var(--sidebar-link); font-size: var(--font-base); }
+.auth-points li { padding-left: var(--space-4); position: relative; }
+/* A small bronze dot before each line (a highlight, not a status). */
+.auth-points li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.auth-form-side { display: flex; align-items: center; justify-content: center; padding: var(--space-6); background: var(--bg); }
+.auth-form { width: 100%; max-width: 360px; }
+.auth-form h1 { margin-bottom: var(--space-1); }
+.demo-accounts { margin-top: var(--space-5); }
+.demo-accounts ul { margin: var(--space-2) 0 0; padding: 0; list-style: none; display: grid; gap: var(--space-1); }
+.demo-accounts li { display: flex; align-items: baseline; gap: var(--space-2); font-size: var(--font-sm); }
+.demo-role { min-width: 72px; color: var(--text-secondary); }
+.field-hint { margin: var(--space-1) 0 0; font-size: var(--font-xs); color: var(--text-secondary); }
+
+/* Browser autofill keeps the normal field look (no light-blue fill). */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px var(--surface) inset;
+  box-shadow: 0 0 0 1000px var(--surface) inset;
+  -webkit-text-fill-color: var(--text);
+  caret-color: var(--text);
+  transition: background-color 9999s ease-out 0s;
+}
+
+/* ---------- Content layout ---------- */
+.shell { max-width: calc(var(--page-max) + 2 * var(--space-6)); margin: 0 auto; padding: var(--space-6); }
+.shell > * + * { margin-top: var(--gap); }
+.grid { display: grid; gap: var(--gap); }
+.two-col { display: grid; gap: var(--gap); grid-template-columns: 260px 1fr; align-items: start; }
+/* Two equal columns (Retailer page); min-width 0 keeps wide tables inside their card. */
+.two-col.even { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.two-col > * { min-width: 0; }
+.nowrap { white-space: nowrap; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--card-pad);
+}
+.card h1, .card h2 { margin-top: 0; }
+
+.muted { color: var(--text-secondary); font-size: var(--font-sm); }
+
+/* ---------- Forms ---------- */
+label {
+  display: block;
+  margin: var(--space-3) 0 var(--space-1);
+  font-weight: 500;
+  font-size: var(--font-xs);
+  color: var(--text-secondary);
+}
+
+/* Controls are 32px high: 1 + 6 + 18 + 6 + 1. */
+input, select, textarea, button, a.button {
+  font: inherit;
+  font-size: var(--font-sm);
+  line-height: 18px;
+  border: 1px solid var(--border-control);
+  border-radius: var(--radius-sm);
+}
+input, select, textarea {
+  width: 100%;
+  padding: 6px 10px;
+  font-size: var(--font-base);
+  background: var(--surface);
+  color: var(--text);
+  margin-top: var(--space-1);
+  transition: border-color 150ms ease;
+}
+input, select { height: var(--control-h); }
+textarea { padding: 7px 10px; line-height: 20px; resize: vertical; }
+input::placeholder, textarea::placeholder { color: var(--text-secondary); }
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+input:disabled, select:disabled, textarea:disabled { background: var(--surface-2); color: var(--text-secondary); }
+
+/* ---------- Buttons ----------
+ * Default button = secondary (white, 1px border). .primary = charcoal, the
+ * main action of a block. .danger = red, only for Reject/Delete.
+ * .small = inside tables. .ghost = no border. .link = a text action.
+ */
+/* a.button: a link to another page that looks like a secondary button. */
+button, a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-h);
+  padding: 6px 12px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 160ms var(--ease-out);
+}
+button:active:not(:disabled), a.button:active { transform: scale(0.97); }
+button.secondary { background: var(--surface); color: var(--text); border-color: var(--border-control); }
+
+button.primary { background: var(--charcoal); color: var(--on-charcoal); border-color: var(--charcoal); }
+
+button.danger { background: var(--surface); color: var(--bad-text); border-color: var(--bad-text); }
+
+button.active { background: var(--surface-3); color: var(--text); border-color: var(--border-control); }
+
+/* Small: 28px, for tables and card headers (1 + 5 + 16 + 5 + 1). */
+button.small, a.button.small { min-height: var(--control-h-sm); padding: 5px 10px; font-size: var(--font-xs); line-height: 16px; }
+
+button.ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-secondary);
+  padding: 6px 10px;
+}
+button.small.ghost { padding: 5px 8px; }
+
+button.link {
+  background: transparent;
+  border-color: transparent;
+  color: var(--accent-text);
+  padding: 6px 4px;
+  text-underline-offset: 3px;
+}
+
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* Hover only on real pointers (a tap on a phone must not leave a hover look). */
+@media (hover: hover) and (pointer: fine) {
+  .sidebar-nav a:hover:not(.active) { background: var(--sidebar-hover); color: var(--on-charcoal); }
+  button.sidebar-signout:hover { background: transparent; color: var(--on-charcoal); text-decoration: underline; }
+  button:hover:not(:disabled):not(.sidebar-signout), a.button:hover { background: var(--surface-2); }
+  button.primary:hover:not(:disabled) { background: var(--charcoal-hover); border-color: var(--charcoal-hover); }
+  button.danger:hover:not(:disabled) { background: var(--bad-bg); }
+  button.ghost:hover:not(:disabled) { background: var(--surface-2); color: var(--text); }
+  button.link:hover:not(:disabled) { background: transparent; text-decoration: underline; }
+  .list button:hover:not(:disabled) { background: var(--surface-2); }
+  tbody tr:hover { background: var(--row-hover); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button, a.button, input, select, textarea, .sidebar-nav a { transition: none; }
+  button:active:not(:disabled), a.button:active { transform: none; }
+}
+
+/* A row: fields share the width, buttons keep their natural size. */
+.row { display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap; }
+.row > * { flex: 1 1 0; min-width: 0; }
+.row > button, .row > strong, .row > .status { flex: 0 0 auto; }
+.row > input, .row > select, .row > textarea { margin-top: 0; }
+.row > h1, .row > h2 { margin: 0; }
+
+/* Main button + secondary action, side by side under a form. */
+.form-actions { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; margin-top: var(--space-4); }
+
+/* ---------- Messages to the user ---------- */
+.error, .notice, .warning, .success {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  margin: var(--space-3) 0;
+  font-size: var(--font-sm);
+}
+.error { color: var(--bad-text); background: var(--bad-bg); border-color: var(--bad-border); }
+.warning { color: var(--wait-text); background: var(--wait-bg); border-color: var(--wait-border); }
+.success { color: var(--ok-text); background: var(--ok-bg); border-color: var(--ok-border); }
+/* .notice is neutral information (not a status). */
+.notice { color: var(--text-secondary); background: var(--surface-2); }
+
+/* ---------- Lists ---------- */
+.list { list-style: none; padding: 0; margin: 0; }
+.list li { border-bottom: 1px solid var(--border); padding: 10px 0; }
+.list button {
+  display: block;
+  width: 100%;
+  min-height: 0;
+  padding: var(--space-2) 10px;
+  text-align: left;
+  background: transparent;
+  color: var(--text);
+  border: 0;
+  font-weight: 400;
+  margin: 2px 0;
+}
+.list button.selected, .list button.active { background: var(--surface-3); color: var(--text); font-weight: 500; }
+/* Chat History: title, then the date in muted 12px; the open one has a bronze bar. */
+.list button { position: relative; }
+.list button.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+.conv-title { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.conv-date { display: block; margin-top: 2px; font-size: var(--font-xs); font-weight: 400; color: var(--text-secondary); }
+
+/* Simple horizontal bar for dashboard values (a small bronze highlight). */
+.bar { height: 6px; background: var(--surface-3); border-radius: 999px; overflow: hidden; margin: var(--space-1) 0 var(--space-3); }
+.bar span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+
+/* ---------- Chat ---------- */
+.messages { max-height: 480px; overflow-y: auto; display: grid; gap: var(--space-2); padding: 2px; }
+.message { padding: var(--space-2) var(--space-3); border-radius: var(--radius); background: var(--surface-2); white-space: pre-wrap; font-size: var(--font-base); }
+.message p { margin: 2px 0 0; }
+.message.user { background: var(--surface-3); }
+.message-role { display: block; font-size: var(--font-xs); font-weight: 500; color: var(--text-secondary); }
+
+/* Empty chat: a heading, one muted line, example questions as chips. */
+.chat-empty { padding: var(--space-5) var(--space-2); }
+.chat-empty h3 { margin: 0 0 var(--space-1); font-size: var(--font-h2); }
+.chat-empty .muted { margin: 0 0 var(--space-4); max-width: 60ch; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+button.chip, a.button.chip {
+  min-height: var(--control-h-sm);
+  padding: 0 var(--space-3);
+  border-radius: 999px;
+  font-size: var(--font-sm);
+  font-weight: 400;
+  white-space: normal;
+  text-align: left;
+}
+
+/* ---------- Status pills ---------- */
+.status { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: var(--font-xs); font-weight: 500; border: 1px solid transparent; }
+/* Running/queued/expired: neutral, so only green/amber/red carry meaning. */
+.status.busy { color: var(--text-secondary); background: var(--surface-3); border-color: var(--border); }
+.status.waiting { color: var(--wait-text); background: var(--wait-bg); border-color: var(--wait-border); }
+.status.done { color: var(--ok-text); background: var(--ok-bg); border-color: var(--ok-border); }
+.status.failed { color: var(--bad-text); background: var(--bad-bg); border-color: var(--bad-border); }
+
+/* ---------- Approval card ---------- */
+.approval-card { border: 1px solid var(--wait-border); background: var(--wait-surface); border-radius: var(--radius); padding: var(--space-3) var(--space-4); margin: var(--space-3) 0; }
+.approval-head { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.approval-lines { margin: var(--space-2) 0; padding-left: 20px; }
+.approval-lines li { margin: var(--space-1) 0; }
+.approval-waiting { margin: 0; font-weight: 500; color: var(--wait-text); }
+.approval-missing { margin: var(--space-2) 0 0; }
+.approval-missing a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+.approval-card details { margin: var(--space-2) 0; }
+.approval-card summary { cursor: pointer; font-size: var(--font-sm); color: var(--text-secondary); }
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: var(--font-xs);
+  background: var(--surface-2);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+}
+
+/* ---------- Page header, panels, small helpers ---------- */
+.page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; margin-bottom: var(--space-4); }
+.page-head h1, .page-head p { margin-bottom: var(--space-1); }
+.shell > .page-head { margin-bottom: 0; } /* the section gap already separates it */
+.inline-field { display: flex; align-items: center; gap: var(--space-2); margin: 0; white-space: nowrap; }
+.inline-field select { width: auto; min-width: 150px; margin-top: 0; }
+.panel-head { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; margin-bottom: var(--space-2); }
+.panel-head h2 { margin: 0; }
+.details { margin: var(--space-3) 0; }
+.details summary { cursor: pointer; font-size: var(--font-sm); color: var(--text-secondary); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Dashboards ---------- */
+.card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-3); margin-bottom: var(--space-3); }
+.card-head h2 { margin-bottom: 2px; }
+.card-head p { margin: 0; }
+button.icon-button { min-width: var(--control-h-sm); padding: 5px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: var(--space-3); }
+.kpi { display: flex; flex-direction: column; gap: 2px; padding: var(--space-3) var(--space-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.kpi-label { font-size: var(--font-xs); color: var(--text-secondary); }
+.kpi-value { font-size: 20px; font-weight: 600; line-height: 1.3; }
+.kpi-note { font-size: var(--font-xs); color: var(--text-secondary); }
+.cell-code { margin-left: var(--space-1); font-size: var(--font-xs); color: var(--text-secondary); }
+.bar-col { width: 28%; min-width: 100px; }
+.bar-col .bar { margin: 0; }
+.route + .route { margin-top: var(--space-4); }
+.route h3 { margin-bottom: var(--space-2); }
+/* Static placeholder lines while a section loads (no animation). */
+.skeleton { display: grid; gap: var(--space-2); padding: var(--space-1) 0; }
+.skeleton span { display: block; height: 12px; border-radius: 6px; background: var(--surface-3); }
+.skeleton span:nth-child(2) { width: 85%; }
+.skeleton span:nth-child(3) { width: 65%; }
+
+/* ---------- Tables ---------- */
+.table-wrap { overflow-x: auto; }
+button.table-toggle { margin-top: var(--space-2); }
+.cell-strong { font-weight: 500; white-space: nowrap; }
+.cell-summary { max-width: 380px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cell-sub { display: block; font-size: var(--font-xs); color: var(--text-secondary); }
+.cell-action { text-align: right; width: 1%; white-space: nowrap; }
+tr.selected td { background: var(--surface-3); }
+/* Rows about 37px for text, 44px with a small button (8 + 28 + 8). */
+table { border-collapse: collapse; width: 100%; font-size: var(--font-sm); font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--border); padding: var(--space-2) var(--space-3); text-align: left; vertical-align: middle; line-height: 20px; }
+th.num, td.num { text-align: right; }
+th { font-size: var(--font-xs); font-weight: 500; color: var(--text-secondary); background: var(--surface-2); }
+th:first-child { border-top-left-radius: var(--radius-sm); }
+th:last-child { border-top-right-radius: var(--radius-sm); }
+
+/* Narrow screens: the sidebar becomes a top bar with the same links. */
+@media (max-width: 899px) {
+  .app { flex-direction: column; }
+  .sidebar {
+    position: static;
+    width: auto;
+    height: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-4);
+    padding: var(--space-3) var(--space-4);
+  }
+  .sidebar-brand { padding: 0; }
+  .sidebar-nav { flex-direction: row; flex-wrap: wrap; flex: 1 1 auto; overflow: visible; padding-bottom: 0; }
+  .sidebar-account {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1) var(--space-3);
+    margin: 0;
+    padding: 0;
+    border-top: 0;
+  }
+  .sidebar-email { max-width: 220px; }
+  button.sidebar-signout { margin-top: 0; }
+  .shell { padding: var(--space-5) var(--space-4); }
+  .two-col, .two-col.even { grid-template-columns: minmax(0, 1fr); }
+  /* Login: brand strip on top, form below. */
+  .auth-page { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .auth-brand { padding: var(--space-5) var(--space-4); }
+  .auth-brand-body { flex: none; padding: var(--space-3) 0 0; }
+  .auth-tagline { margin: 0; font-size: 16px; }
+  .auth-points, .auth-footer { display: none; }
+  .auth-form-side { align-items: flex-start; padding: var(--space-5) var(--space-4); }
+}
+
+/* Assistant answers: lists and tables instead of raw markdown. */
+.message:not(.user) { white-space: normal; }
+.rich p { margin: 4px 0; white-space: pre-wrap; }
+.rich ul, .rich ol { margin: 6px 0; padding-inline-start: 22px; }
+.rich li { margin: 3px 0; }
+.rich h4 { margin: 8px 0 4px; font-size: var(--font-base); font-weight: 600; }
+.rich-table { overflow-x: auto; margin: 8px 0; }
+.rich-table table { border-collapse: collapse; width: 100%; font-size: var(--font-sm, 13px); background: #fff; }
+.rich-table th, .rich-table td { border: 1px solid var(--surface-3); padding: 6px 10px; text-align: start; }
+.rich-table th { background: var(--surface-3); font-weight: 600; }

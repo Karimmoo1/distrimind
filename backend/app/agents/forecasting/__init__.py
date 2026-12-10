@@ -1,0 +1,1 @@
+"""Deterministic demand forecasting agent."""

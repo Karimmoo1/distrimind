@@ -1,0 +1,119 @@
+[
+  {
+    "id": "returns-policy-overview-of-returns",
+    "title": "Returns policy: Overview of returns",
+    "text": "Returns policy: Overview of returns. Return policy: we accept returns in four situations. Damaged or wrong products, products that break the shelf-life guarantee, change-of-mind returns of sealed cartons, and slow-moving stock exchanges. Each situation has its own time limit and conditions, explained in the sections below. All approved returns are settled by replacement or by credit note. We do not pay cash refunds.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-damaged-or-wrong-products",
+    "title": "Returns policy: Damaged or wrong products",
+    "text": "Returns policy: Damaged or wrong products. If a product arrives damaged, or is not the product you ordered, report it within 24 hours of delivery. Send a photo of the products and the delivery note to your sales representative. We replace the products or issue a credit note within 3 working days of approving the claim. Damage you did not report within 24 hours may not be accepted.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-shelf-life-guarantee",
+    "title": "Returns policy: Shelf-life guarantee",
+    "text": "Returns policy: Shelf-life guarantee. We guarantee that every product with an expiry date reaches you with at least 50% of its total shelf life remaining. If a delivered product has less than 50% remaining, report it within 48 hours of delivery. We collect it and give you a full replacement or credit note. The guarantee does not apply to clearance products or to household consumables, which have no expiry date.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-change-of-mind-returns",
+    "title": "Returns policy: Change-of-mind returns",
+    "text": "Returns policy: Change-of-mind returns. You may return sealed, unopened full cartons of non-perishable products within 7 days of delivery. The cartons must be in the condition we delivered them. We charge a 10% restocking fee on the invoice value of the returned goods and settle the rest by credit note. Partial cartons cannot be returned.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-products-that-cannot-be-returned",
+    "title": "Returns policy: Products that cannot be returned",
+    "text": "Returns policy: Products that cannot be returned. We do not accept change-of-mind returns of clearance products, promotional free goods, discontinued products, opened or marked cartons, or products delivered more than 7 days ago. We do not accept returns of products that expired while in your stock. Damaged or wrong product claims follow their own rule and are not affected by this list.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-how-to-request-a-return",
+    "title": "Returns policy: How to request a return",
+    "text": "Returns policy: How to request a return. Contact your sales representative with the invoice number, the SKU codes, the quantities and the reason. For damage, include photos. We confirm approval and collect approved returns on your next delivery day. We check the goods when we collect them, and the credit note is issued after the check.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-credit-notes",
+    "title": "Returns policy: Credit notes",
+    "text": "Returns policy: Credit notes. A credit note is a balance on your account that reduces your next invoice. Credit notes are valid for 60 days from the issue date. They cannot be exchanged for cash and cannot be transferred to another retailer. Unused credit after 60 days expires.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-slow-moving-stock-exchange",
+    "title": "Returns policy: Slow-moving stock exchange",
+    "text": "Returns policy: Slow-moving stock exchange. Once per quarter you may exchange slow-moving, non-perishable products for other products. The exchange value is limited to 3% of your purchases in the previous quarter. Products must be sealed and have at least 90 days of shelf life remaining. Talk to your sales representative to arrange the exchange.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "returns-policy-expired-products-in-your-stock",
+    "title": "Returns policy: Expired products in your stock",
+    "text": "Returns policy: Expired products in your stock. We cannot take back products that expired while in your stock. To avoid this, tell your sales representative at least 30 days before a product expires. We may include slow-moving products in a clearance or bundle offer. Check expiry dates when you receive each delivery.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://returns-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "returns-policy",
+      "language": "en"
+    }
+  }
+]

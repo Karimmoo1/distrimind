@@ -1,0 +1,132 @@
+[
+  {
+    "id": "promotion-policy-types-of-promotions",
+    "title": "Promotion policy: Types of promotions",
+    "text": "Promotion policy: Types of promotions. Promotion policy: we run four kinds of promotions. Percentage discounts reduce the price of a product. Free goods offers give extra cartons when you buy a set quantity. Bundle offers give a discount when you buy two named products together. Clearance offers sell products that are close to their expiry date at a reduced price. Current promotions, dates and prices are in the ordering system. This document explains the rules.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-percentage-discount-promotions",
+    "title": "Promotion policy: Percentage discount promotions",
+    "text": "Promotion policy: Percentage discount promotions. A percentage discount promotion reduces the list price of a named product by a stated percentage, for example 5% or 10%, between a start date and an end date. The reduced price is applied automatically on your order. Percentage promotions are limited to stock that is available during the promotion period.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-free-goods-promotions",
+    "title": "Promotion policy: Free goods promotions",
+    "text": "Promotion policy: Free goods promotions. A free goods promotion gives extra cartons of the same product when you buy a set quantity, for example buy 10 cartons and get 1 carton free. Free cartons are delivered with the same order and shown on the invoice at zero price. The free quantity is added in whole cartons only.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-bundle-offers",
+    "title": "Promotion policy: Bundle offers",
+    "text": "Promotion policy: Bundle offers. A bundle offer gives a discount when you buy two named products together in the same order, for example a snack and a soft drink. Both products must be in the order in the quantities stated in the offer. If you remove one product, the bundle discount is removed. Bundle discounts are shown on the invoice line of each product.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-promotion-dates-and-cut-off",
+    "title": "Promotion policy: Promotion dates and cut-off",
+    "text": "Promotion policy: Promotion dates and cut-off. A promotion starts at 00:00 on its start date and ends at 23:59 on its end date. An order qualifies if you confirm it before the end of the promotion. The price you get is fixed when you confirm the order, even if delivery happens after the promotion ends. We do not extend promotions after they end.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-promotion-quotas",
+    "title": "Promotion policy: Promotion quotas",
+    "text": "Promotion policy: Promotion quotas. Each promotion has a maximum quantity per retailer, shown in the offer. If no maximum is shown, the limit is 20 cartons per retailer for the whole promotion period. Quantities above the maximum are sold at the regular price. Quotas stop a single retailer taking all of a limited promotion.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-combining-promotions-and-discounts",
+    "title": "Promotion policy: Combining promotions and discounts",
+    "text": "Promotion policy: Combining promotions and discounts. Only one promotion or discount applies to each product line. If more than one offer is available for the same product, we apply the one that saves you the most. Volume discounts and early payment discounts are separate from promotions, and the volume discount does not apply to promotional lines.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-ramadan-promotions-and-early-ordering",
+    "title": "Promotion policy: Ramadan promotions and early ordering",
+    "text": "Promotion policy: Ramadan promotions and early ordering. Before and during Ramadan, demand rises and delivery slots fill quickly. We run a Ramadan campaign starting 2 weeks before Ramadan and ending on the last day of Ramadan. We recommend placing larger orders early in the campaign to secure stock and your preferred delivery window.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-clearance-offers",
+    "title": "Promotion policy: Clearance offers",
+    "text": "Promotion policy: Clearance offers. Clearance offers sell products that are close to their expiry date at a reduced price. Clearance products are clearly marked as clearance on the offer and on the invoice. They are final sale, cannot be returned, and the shelf-life guarantee does not apply to them. Check the expiry date before you order.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  },
+  {
+    "id": "promotion-policy-where-to-find-current-promotions",
+    "title": "Promotion policy: Where to find current promotions",
+    "text": "Promotion policy: Where to find current promotions. This document does not list current promotions or their prices. Active promotions, start and end dates, quotas and discounted prices are shown in the ordering system and by your sales representative. For the exact end date of an offer, always check the offer in the ordering system.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://promotion-policy",
+    "metadata": {
+      "synthetic": "true",
+      "document": "promotion-policy",
+      "language": "en"
+    }
+  }
+]

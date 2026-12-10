@@ -1,0 +1,132 @@
+[
+  {
+    "id": "account-and-payment-terms-account-types",
+    "title": "Account and payment terms: Account types",
+    "text": "Account and payment terms: Account types. Account and payment terms: we offer three account types. A cash account is paid on delivery and needs no contract. A credit account lets an approved retailer pay after delivery. A supply contract is a 12-month agreement for large retailers with the best credit terms and the longest price notice.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-opening-a-credit-account",
+    "title": "Account and payment terms: Opening a credit account",
+    "text": "Account and payment terms: Opening a credit account. To apply for a credit account, send us your commercial register, your tax card and a signed credit application form. We review the application within 5 working days and tell you the approved credit limit. New credit accounts start with a limit set by our credit team. We may ask for a bank reference.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-payment-terms-and-credit-limits",
+    "title": "Account and payment terms: Payment terms and credit limits",
+    "text": "Account and payment terms: Payment terms and credit limits. A cash account pays on delivery. A credit account pays within 7 days of delivery, with a credit limit of up to 15,000 EGP. A supply contract pays within 30 days, with a credit limit of up to 60,000 EGP. Orders that would exceed your credit limit need payment first.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-accepted-payment-methods",
+    "title": "Account and payment terms: Accepted payment methods",
+    "text": "Account and payment terms: Accepted payment methods. We accept cash on delivery, bank transfer and mobile wallet payments. For bank transfer and mobile wallet, include your account number and the invoice number in the payment reference. A payment counts as received on the day it arrives in our account, not the day you send it.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-late-payment",
+    "title": "Account and payment terms: Late payment",
+    "text": "Account and payment terms: Late payment. If an invoice is overdue by more than 3 days, we put new orders on hold until the account is paid. A late fee of 2% of the overdue balance applies for each full 30 days of delay. If an invoice stays unpaid for 60 days, we suspend the account.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-credit-limit-reviews",
+    "title": "Account and payment terms: Credit limit reviews",
+    "text": "Account and payment terms: Credit limit reviews. We review credit limits every quarter. After 3 months of on-time payments, you may ask for an increase of up to 20% of your current limit. We may reduce a limit if payments are late repeatedly. We tell you in writing before changing a limit.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-supply-contract",
+    "title": "Account and payment terms: Supply contract",
+    "text": "Account and payment terms: Supply contract. A supply contract runs for 12 months and renews automatically unless either side gives 30 days written notice. The retailer agrees to buy at least 40,000 EGP of products per month. In return, we give 30 days payment terms and 15 days notice of price changes. If monthly purchases fall below the minimum for 2 months, we may move the account back to standard terms.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-sales-representative-visits",
+    "title": "Account and payment terms: Sales representative visits",
+    "text": "Account and payment terms: Sales representative visits. Each retailer has an assigned sales representative. Supply-contract accounts receive a visit every week and other accounts every 2 weeks. The representative takes orders, checks stock, explains promotions and passes on complaints. You can also place orders by phone, through the ordering system, or by asking the assistant.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-complaints-and-disputes",
+    "title": "Account and payment terms: Complaints and disputes",
+    "text": "Account and payment terms: Complaints and disputes. Raise a complaint first with your sales representative. If it is not solved in 5 working days, ask for a management review. We answer management reviews within 10 working days. Invoice errors have their own 5 working day rule, explained in the pricing policy.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  },
+  {
+    "id": "account-and-payment-terms-account-suspension-and-termination",
+    "title": "Account and payment terms: Account suspension and termination",
+    "text": "Account and payment terms: Account suspension and termination. We may suspend an account for 60 days of unpaid invoices or for serious breaches of these terms. A suspended account can be reopened after full payment. Either side may end a cash or credit account with 14 days written notice, after all open invoices are paid.",
+    "category": "policy",
+    "visibility": "public",
+    "source": "knowledge://account-and-payment-terms",
+    "metadata": {
+      "synthetic": "true",
+      "document": "account-and-payment-terms",
+      "language": "en"
+    }
+  }
+]

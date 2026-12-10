@@ -1,0 +1,55 @@
+"""Business domain enumerations."""
+
+from __future__ import annotations
+
+from enum import StrEnum
+
+
+class EntityStatus(StrEnum):
+    ACTIVE = "ACTIVE"
+    INACTIVE = "INACTIVE"
+    SUSPENDED = "SUSPENDED"
+
+
+class OrderStatus(StrEnum):
+    PENDING = "PENDING"
+    CONFIRMED = "CONFIRMED"
+    SHIPPED = "SHIPPED"
+    DELIVERED = "DELIVERED"
+    CANCELLED = "CANCELLED"
+
+
+class DeliveryStatus(StrEnum):
+    PLANNED = "PLANNED"
+    IN_TRANSIT = "IN_TRANSIT"
+    DELIVERED = "DELIVERED"
+    FAILED = "FAILED"
+
+
+class ExecutionStatus(StrEnum):
+    RUNNING = "RUNNING"
+    WAITING_APPROVAL = "WAITING_APPROVAL"
+    COMPLETED = "COMPLETED"
+    REJECTED = "REJECTED"
+    FAILED = "FAILED"
+
+
+class ApprovalStatus(StrEnum):
+    PENDING = "PENDING"
+    APPROVED = "APPROVED"
+    REJECTED = "REJECTED"
+    EXPIRED = "EXPIRED"
+
+
+class ActionType(StrEnum):
+    PURCHASE_ORDER = "PURCHASE_ORDER"
+    PRICE_CHANGE = "PRICE_CHANGE"
+    ROUTE_DISPATCH = "ROUTE_DISPATCH"
+
+
+class DocumentCategory(StrEnum):
+    PRODUCT_DESCRIPTION = "PRODUCT_DESCRIPTION"
+    PRODUCT_DOCUMENTATION = "PRODUCT_DOCUMENTATION"
+    COMPANY_POLICY = "COMPANY_POLICY"
+    RETAILER_FAQ = "RETAILER_FAQ"
+    BUSINESS_DOCUMENTATION = "BUSINESS_DOCUMENTATION"

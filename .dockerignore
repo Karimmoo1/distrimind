@@ -1,0 +1,45 @@
+# Local secrets and environment overrides
+.env
+.env.*
+
+# Version control and local tooling
+.git
+.gitignore
+.opencode
+.venv
+**/.venv
+**/.git
+
+# Local caches (embedding models, pip/hf caches)
+.cache/
+**/.cache/
+
+# Python caches and test artifacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+**/*.py[cod]
+*.egg-info/
+**/*.egg-info/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+**/.mypy_cache/
+.ruff_cache/
+**/.ruff_cache/
+
+# Node and Next.js build artifacts
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+
+# Local data and generated databases
+*.db
+**/*.db
+*.sqlite
+**/*.sqlite
+*.sqlite3
+**/*.sqlite3
+data/
+tmp/

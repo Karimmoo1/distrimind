@@ -1,0 +1,202 @@
+name: distribmin
+
+x-backend-env: &backend-env
+  env_file:
+    - .env
+  environment:
+    DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-distribmin}:${POSTGRES_PASSWORD:-distribmin}@postgres:5432/${POSTGRES_DB:-distribmin}
+    CHECKPOINT_DATABASE_URL: postgresql://${POSTGRES_USER:-distribmin}:${POSTGRES_PASSWORD:-distribmin}@postgres:5432/${POSTGRES_DB:-distribmin}
+    REDIS_URL: redis://redis:6379/0
+    QDRANT_URL: http://qdrant:6333
+    EMBEDDING_CACHE_DIR: /cache/fastembed
+    CELERY_TASK_ALWAYS_EAGER: "false"
+    CORS_ORIGINS: http://localhost:3000,http://localhost:8501
+    STREAMLIT_API_BASE_URL: http://api:8000/api/v1
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-distribmin}
+      POSTGRES_USER: ${POSTGRES_USER:-distribmin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-distribmin}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-distribmin} -d ${POSTGRES_DB:-distribmin}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  qdrant:
+    image: qdrant/qdrant:v1.15.5
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  migrate:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    <<: *backend-env
+    restart: "no"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command:
+      - sh
+      - -c
+      - alembic upgrade head && python -m scripts.seed_database --mode demo --if-empty
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    <<: *backend-env
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+      migrate:
+        condition: service_completed_successfully
+    volumes:
+      - fastembed_cache:/cache/fastembed
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/health/live', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+
+  worker:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    <<: *backend-env
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    volumes:
+      - fastembed_cache:/cache/fastembed
+    # PROMETHEUS_MULTIPROC_DIR is exported here (not under "environment:") so the
+    # shared backend-env block keeps its DATABASE_URL, REDIS_URL, etc.
+    command: >
+      sh -c "mkdir -p /tmp/prom_multiproc && rm -f /tmp/prom_multiproc/*
+      && export PROMETHEUS_MULTIPROC_DIR=/tmp/prom_multiproc
+      && exec celery -A app.workers.celery_app worker -Q orchestration,ingestion,maintenance -l info --concurrency 2"
+
+  beat:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    <<: *backend-env
+    restart: unless-stopped
+    depends_on:
+      redis:
+        condition: service_healthy
+    command: celery -A app.workers.celery_app beat -l info
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    <<: *backend-env
+    working_dir: /app
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    command: streamlit run frontend/streamlit_app/app.py --server.headless true --server.port 8501
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/next_app/Dockerfile
+      args:
+        NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-http://localhost:8000/api/v1}
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL:-http://localhost:8000/api/v1}
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    restart: unless-stopped
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./deployments/monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    depends_on:
+      api:
+        condition: service_started
+
+  grafana:
+    image: grafana/grafana:11.3.0
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-admin}
+    volumes:
+      - ./deployments/monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./deployments/monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+      - grafana_data:/var/lib/grafana
+    depends_on:
+      prometheus:
+        condition: service_started
+
+  seed-kb:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    <<: *backend-env
+    restart: "no"
+    profiles:
+      - seed
+    depends_on:
+      qdrant:
+        condition: service_started
+    volumes:
+      - fastembed_cache:/cache/fastembed
+    command: python -m scripts.seed_knowledge_base --recreate
+
+volumes:
+  postgres_data:
+  redis_data:
+  qdrant_data:
+  grafana_data:
+  prometheus_data:
+  fastembed_cache:

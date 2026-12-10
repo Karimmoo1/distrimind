@@ -1,0 +1,145 @@
+[
+  {
+    "id": "product-catalog-about-the-catalog",
+    "title": "Product catalog: About the catalog",
+    "text": "Product catalog: About the catalog. The catalog has eight product categories with five products each. This document describes each category, its products, and how to store them. It does not list prices or stock, because those change often. Use the product lookup for current prices and availability.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-beverages",
+    "title": "Product catalog: Beverages",
+    "text": "Product catalog: Beverages. The Beverages category has five products: Sparkling Water, Orange Juice, Green Tea, Coffee Beans, and Apple Juice. Store them at room temperature, away from direct sunlight. Refrigerate juices after opening and use them within 3 days.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-snacks",
+    "title": "Product catalog: Snacks",
+    "text": "Product catalog: Snacks. The Snacks category has five products: Potato Chips, Roasted Nuts, Chocolate Bar, Granola Bar, and Popcorn. Keep them cool and dry. Chocolate softens in heat, and crushed packs are the most common damage, so do not stack boxes high.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-dairy-eggs",
+    "title": "Product catalog: Dairy & Eggs",
+    "text": "Product catalog: Dairy & Eggs. The Dairy & Eggs category has five products: Whole Milk, Greek Yogurt, Cheddar Cheese, Free Range Eggs, and Butter. They must stay refrigerated between 2 and 6 degrees Celsius. They have a short shelf life, so check the expiry date when the delivery arrives.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-bakery",
+    "title": "Product catalog: Bakery",
+    "text": "Product catalog: Bakery. The Bakery category has five products: Sourdough Bread, Croissant, Bagels, Muffins, and Flatbread. These are fresh goods with a shelf life of only a few days. Store them in a cool, dry place and sell them quickly.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-household",
+    "title": "Product catalog: Household",
+    "text": "Product catalog: Household. The Household category has five products: Dish Soap, Laundry Detergent, Paper Towels, Trash Bags, and All Purpose Cleaner. Keep them dry. Store cleaning liquids upright, away from food and out of children's reach.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-personal-care",
+    "title": "Product catalog: Personal Care",
+    "text": "Product catalog: Personal Care. The Personal Care category has five products: Shampoo, Toothpaste, Body Lotion, Hand Soap, and Razor Blades. Store them in a cool, dry place away from direct sunlight.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-frozen-foods",
+    "title": "Product catalog: Frozen Foods",
+    "text": "Product catalog: Frozen Foods. The Frozen Foods category has five products: Frozen Peas, Frozen Pizza, Ice Cream, Frozen Berries, and French Fries. Keep them frozen at minus 18 degrees Celsius or colder. Do not refreeze a product that has thawed. Report any delivery that arrives thawed.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-canned-goods",
+    "title": "Product catalog: Canned Goods",
+    "text": "Product catalog: Canned Goods. The Canned Goods category has five products: Canned Tomatoes, Canned Beans, Tuna, Chicken Soup, and Olive Oil. They have a long shelf life. Store them dry and report dented, leaking, or swollen cans.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-shelf-life-and-expiry-dates",
+    "title": "Product catalog: Shelf life and expiry dates",
+    "text": "Product catalog: Shelf life and expiry dates. Every product that expires carries a printed expiry or best-before date on each unit. Dairy and eggs, bakery, and frozen foods have the shortest shelf life. Household products and canned goods last longest. The shelf-life guarantee in the returns policy applies to products with an expiry date.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  },
+  {
+    "id": "product-catalog-ordering-units",
+    "title": "Product catalog: Ordering units",
+    "text": "Product catalog: Ordering units. Products are ordered in whole units, in the unit shown for each product in the ordering system. We do not split units. Ask your sales representative for current availability.",
+    "category": "product",
+    "visibility": "public",
+    "source": "knowledge://product-catalog",
+    "metadata": {
+      "synthetic": "true",
+      "document": "product-catalog",
+      "language": "en"
+    }
+  }
+]

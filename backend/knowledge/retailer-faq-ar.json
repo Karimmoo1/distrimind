@@ -1,0 +1,106 @@
+[
+  {
+    "id": "retailer-faq-ar-q01",
+    "title": "الأسئلة الشائعة للبائعين: ما هو آخر موعد لتقديم الطلب؟",
+    "text": "الأسئلة الشائعة للبائعين: ما هو آخر موعد لتقديم الطلب؟. الطلبات المؤكدة قبل الساعة 2:00 ظهرا تسلم في يوم التسليم التالي لمدينتك. الطلبات المؤكدة بعد ذلك تعتبر مقدمة في يوم العمل التالي. أيام العمل من السبت إلى الخميس.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  },
+  {
+    "id": "retailer-faq-ar-q02",
+    "title": "الأسئلة الشائعة للبائعين: هل يوجد توصيل يوم الجمعة؟",
+    "text": "الأسئلة الشائعة للبائعين: هل يوجد توصيل يوم الجمعة؟. لا. لا نقوم بتوصيل اعتيادي يوم الجمعة ولا في الإجازات الرسمية. إذا وقع موعد التسليم في إجازة ينتقل إلى يوم التسليم التالي.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  },
+  {
+    "id": "retailer-faq-ar-q03",
+    "title": "الأسئلة الشائعة للبائعين: ماذا أفعل إذا وصلت البضاعة تالفة؟",
+    "text": "الأسئلة الشائعة للبائعين: ماذا أفعل إذا وصلت البضاعة تالفة؟. أبلغ مندوب المبيعات خلال 24 ساعة من التسليم مع صورة للمنتجات وإيصال التسليم. نستبدل المنتجات أو نصدر إشعارا دائنا خلال 3 أيام عمل من الموافقة على الطلب.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  },
+  {
+    "id": "retailer-faq-ar-q04",
+    "title": "الأسئلة الشائعة للبائعين: كم مدة صلاحية الإشعار الدائن؟",
+    "text": "الأسئلة الشائعة للبائعين: كم مدة صلاحية الإشعار الدائن؟. الإشعار الدائن صالح لمدة 60 يوما من تاريخ الإصدار، ولا يمكن استبداله بنقد.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  },
+  {
+    "id": "retailer-faq-ar-q05",
+    "title": "الأسئلة الشائعة للبائعين: ما هو الحد الأدنى لقيمة الطلب؟",
+    "text": "الأسئلة الشائعة للبائعين: ما هو الحد الأدنى لقيمة الطلب؟. الحد الأدنى لقيمة الطلب هو 3,000 جنيه لجميع البائعين. الطلبات التي تبلغ الحد الأدنى أو أكثر يكون توصيلها مجانيا.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  },
+  {
+    "id": "retailer-faq-ar-q06",
+    "title": "الأسئلة الشائعة للبائعين: ما هي رسوم الطلبات الصغيرة؟",
+    "text": "الأسئلة الشائعة للبائعين: ما هي رسوم الطلبات الصغيرة؟. في القاهرة الكبرى فقط نقبل الطلبات الأقل من الحد الأدنى مقابل رسوم قدرها 100 جنيه. في بقية المدن لا نقبل الطلبات الأقل من الحد الأدنى.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  },
+  {
+    "id": "retailer-faq-ar-q07",
+    "title": "الأسئلة الشائعة للبائعين: كيف أعرف حالة طلبي؟",
+    "text": "الأسئلة الشائعة للبائعين: كيف أعرف حالة طلبي؟. اسأل المساعد عن حالة طلبك أو افتح صفحة طلباتك. يقرأ المساعد بيانات طلباتك مباشرة من النظام، فتكون الإجابة محدثة.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  },
+  {
+    "id": "retailer-faq-ar-q08",
+    "title": "الأسئلة الشائعة للبائعين: ماذا يحدث إذا تأخرت في السداد؟",
+    "text": "الأسئلة الشائعة للبائعين: ماذا يحدث إذا تأخرت في السداد؟. إذا تأخرت الفاتورة أكثر من 3 أيام نوقف الطلبات الجديدة حتى السداد. وتضاف غرامة تأخير 2% من الرصيد المتأخر عن كل 30 يوما كاملة من التأخير.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-ar",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-ar",
+      "language": "ar"
+    }
+  }
+]

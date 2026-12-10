@@ -1,0 +1,197 @@
+[
+  {
+    "id": "retailer-faq-en-how-do-i-check-my-order-status",
+    "title": "Retailer FAQ: How do I check my order status?",
+    "text": "Retailer FAQ: How do I check my order status?. Ask the assistant for the status of your order, or open your orders page. The assistant reads your orders directly from the system, so the answer is current.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-what-time-is-the-order-cut-off",
+    "title": "Retailer FAQ: What time is the order cut-off?",
+    "text": "Retailer FAQ: What time is the order cut-off?. Orders confirmed before 2:00 PM are delivered on the next delivery day for your city. Orders confirmed later count as placed the next working day. Working days are Saturday to Thursday.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-do-you-deliver-on-fridays",
+    "title": "Retailer FAQ: Do you deliver on Fridays?",
+    "text": "Retailer FAQ: Do you deliver on Fridays?. No. We do not make routine deliveries on Fridays or on official public holidays. A delivery due on a holiday moves to the next delivery day.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-what-is-the-minimum-order-value",
+    "title": "Retailer FAQ: What is the minimum order value?",
+    "text": "Retailer FAQ: What is the minimum order value?. The minimum order value is 3,000 EGP for every retailer. Orders at or above it get free delivery.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-what-is-the-small-order-fee",
+    "title": "Retailer FAQ: What is the small-order fee?",
+    "text": "Retailer FAQ: What is the small-order fee?. In Greater Cairo only, orders below the minimum are accepted for a small-order fee of 100 EGP. Other cities cannot order below the minimum.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-how-does-express-delivery-work",
+    "title": "Retailer FAQ: How does express delivery work?",
+    "text": "Retailer FAQ: How does express delivery work?. In Cairo and Giza, orders confirmed before 10:00 AM can be delivered the same day for 150 EGP if the order is at least 3,000 EGP and stock and drivers allow it.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-what-do-i-do-if-goods-arrive-damaged",
+    "title": "Retailer FAQ: What do I do if goods arrive damaged?",
+    "text": "Retailer FAQ: What do I do if goods arrive damaged?. Report it to your sales representative within 24 hours with a photo and the delivery note. We replace the products or issue a credit note within 3 working days of approving the claim.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-what-is-the-shelf-life-guarantee",
+    "title": "Retailer FAQ: What is the shelf-life guarantee?",
+    "text": "Retailer FAQ: What is the shelf-life guarantee?. Every product with an expiry date reaches you with at least 50 percent of its shelf life left. If not, report it within 48 hours for a replacement or credit note.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-can-i-return-products-i-changed-my-mind-about",
+    "title": "Retailer FAQ: Can I return products I changed my mind about?",
+    "text": "Retailer FAQ: Can I return products I changed my mind about?. You can return sealed, unopened full cartons of non-perishable products within 7 days of delivery. A 10 percent restocking fee applies and you receive a credit note.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-how-long-is-a-credit-note-valid",
+    "title": "Retailer FAQ: How long is a credit note valid?",
+    "text": "Retailer FAQ: How long is a credit note valid?. A credit note is valid for 60 days from the issue date. It cannot be exchanged for cash.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-how-do-i-open-a-credit-account",
+    "title": "Retailer FAQ: How do I open a credit account?",
+    "text": "Retailer FAQ: How do I open a credit account?. Send your commercial register, your tax card, and a signed credit application. We answer within 5 working days with your credit limit.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-what-happens-if-i-pay-late",
+    "title": "Retailer FAQ: What happens if I pay late?",
+    "text": "Retailer FAQ: What happens if I pay late?. If an invoice is more than 3 days overdue, new orders are put on hold until you pay. A late fee of 2 percent of the overdue balance applies for each full 30 days of delay.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-can-i-use-two-promotions-on-the-same-product",
+    "title": "Retailer FAQ: Can I use two promotions on the same product?",
+    "text": "Retailer FAQ: Can I use two promotions on the same product?. No. Only one promotion or discount applies to each product line, and we apply the one that saves you the most.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-when-do-ramadan-promotions-start",
+    "title": "Retailer FAQ: When do Ramadan promotions start?",
+    "text": "Retailer FAQ: When do Ramadan promotions start?. The Ramadan campaign starts 2 weeks before Ramadan and ends on the last day of Ramadan. Order early to secure stock and your delivery window.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  },
+  {
+    "id": "retailer-faq-en-how-do-i-dispute-an-invoice",
+    "title": "Retailer FAQ: How do I dispute an invoice?",
+    "text": "Retailer FAQ: How do I dispute an invoice?. Tell your sales representative within 5 working days of the invoice date, with the invoice number and the lines you question. We review it within 5 working days.",
+    "category": "faq",
+    "visibility": "public",
+    "source": "knowledge://retailer-faq-en",
+    "metadata": {
+      "synthetic": "true",
+      "document": "retailer-faq-en",
+      "language": "en"
+    }
+  }
+]
