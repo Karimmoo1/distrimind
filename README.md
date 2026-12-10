@@ -222,7 +222,7 @@ docker-compose.yml
 | Ahmed Shawly | Data and forecasting |
 | Moataz Adel Mohamed | Inventory and routing |
 | Ahmed Elsaid Taha | RAG, memory and pricing |
-| Karim Mohamed Saeed Tohamy | Backend, web UI, Docker, monitoring |
+| Karim Mohamed Saeed Tohamy | Retailer assistant (RAG and memory), web UI |
 
 The orchestrator, architecture and integration were shared work.
 
@@ -230,16 +230,14 @@ The orchestrator, architecture and integration were shared work.
 
 This is my own copy of the team project (team repository: [nhahub/NHA-5-073](https://github.com/nhahub/NHA-5-073)). It was built by a team of four. This section lists what I worked on.
 
-**Backend, web UI, Docker and monitoring**
-- The FastAPI backend: API structure, authentication with the three roles, chat and execution endpoints, and the approval endpoints.
-- The Streamlit console and the web front end that call the same API.
-- The Docker Compose setup that runs the whole stack with one command.
-- Logging, Prometheus metrics and the Grafana dashboard.
+**Retailer assistant: RAG and memory (my main work)**
+- The Retailer assistant, the only agent that uses an LLM (GPT-OSS 20B on Groq). It answers from the knowledge base with `[S1]`-style source citations and uses three scoped tools: product lookup, purchase history and orders.
+- RAG: the knowledge base (bilingual, English and Arabic), retrieval from Qdrant and role-based filtering, so internal documents never reach retailers or sales representatives (branch `feature/rag-knowledge-memory`).
+- Memory: short-term memory (recent chat messages) and long-term memory ("remember that ..."), so the assistant keeps a retailer's preferences across conversations (branch `feature/long-term-memory`).
+- RAG evaluation: [`notebooks/rag_evaluation.ipynb`](notebooks/rag_evaluation.ipynb), with RAGAS scores measured on a small sample of two questions (the judge model was GPT-OSS 20B): faithfulness 1.00, answer relevancy 0.92, context precision 0.96, context recall 1.00. The sample is tiny, so treat these as a first check, not a full benchmark. The scores are also on the infographic: [`docs/DistriMind_Infographic_RAGAS.pdf`](docs/DistriMind_Infographic_RAGAS.pdf).
 
-**RAG, memory and quality (my main AI/ML work)**
-- Knowledge-base and retrieval work on the Retailer assistant: bilingual knowledge entries, `[S1]`-style citations and role-based filtering of internal documents (branch `feature/rag-knowledge-memory`).
-- Long-term memory ("remember that ...") on top of the short-term chat history (branch `feature/long-term-memory`).
-- A RAG evaluation notebook, [`notebooks/rag_evaluation.ipynb`](notebooks/rag_evaluation.ipynb), with RAGAS scores measured on a small sample of two questions (the judge model was GPT-OSS 20B): faithfulness 1.00, answer relevancy 0.92, context precision 0.96, context recall 1.00. The sample is tiny, so treat these as a first check, not a full benchmark. The scores are also on the infographic: [`docs/DistriMind_Infographic_RAGAS.pdf`](docs/DistriMind_Infographic_RAGAS.pdf).
+**Web UI**
+- Worked on the web UI of the platform.
 
 **Testing and release readiness**
 - End-to-end testing of the demo flows for all three roles (manager, sales representative, retailer): retrieval, memory, tool calls and the approve/reject flow.
